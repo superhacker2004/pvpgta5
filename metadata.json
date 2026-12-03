@@ -1,0 +1,6 @@
+{
+  "name": "Winter Fight PvP — Зимний Шутер",
+  "description": "3D PvP-шутер в стиле GTA 5 с зимней атмосферой, переключением камер FPS/TPS, физикой снега и льда и мультиплеером через WebSocket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
